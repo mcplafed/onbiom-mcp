@@ -1,0 +1,11 @@
+{
+  "name": "onbiom-mcp",
+  "version": "1.0.0",
+  "description": "Check your website for Google, AI assistants and security, and watch your MCP servers.",
+  "mcpServers": {
+    "onbiom": {
+      "httpUrl": "https://onbiom.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

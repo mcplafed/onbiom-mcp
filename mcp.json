@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "onbiom": {
+      "type": "http",
+      "url": "https://onbiom.com/mcp"
+    }
+  }
+}

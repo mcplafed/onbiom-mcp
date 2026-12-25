@@ -1,0 +1,30 @@
+{
+  "name": "onbiom",
+  "displayName": "Onbiom",
+  "version": "1.0.0",
+  "description": "Check your website for Google, AI assistants and security, and watch your MCP servers.",
+  "author": {
+    "name": "Nebiom",
+    "email": "support@onbiom.com"
+  },
+  "homepage": "https://onbiom.com",
+  "repository": "https://github.com/mcplafed/onbiom-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "website-audit",
+    "seo",
+    "ai-visibility",
+    "security",
+    "mcp",
+    "monitoring"
+  ],
+  "category": "integrations",
+  "tags": [
+    "seo",
+    "website-audit",
+    "mcp",
+    "monitoring"
+  ],
+  "mcpServers": "./mcp.json"
+}
