@@ -4,6 +4,12 @@ Ask your AI assistant what to fix on your website. [Onbiom](https://onbiom.com) 
 
 This repository holds only the connection files. The server itself runs at `https://onbiom.com/mcp` (Streamable HTTP, OAuth sign-in).
 
+## Try a website check in your browser
+
+A finished page can still send search engines a `noindex` instruction.
+
+[See the 20-second example and check a site you manage](https://onbiom.com/noindex-check). Free browser check. No account needed.
+
 ## Connect
 
 **Gemini CLI**
@@ -43,7 +49,7 @@ Leave any OAuth client ID and secret empty: the client registers itself, and you
 
 ## Good to know
 
-- You need an Onbiom account. There is a free plan; limits are on the [plans page](https://onbiom.com/pricing).
+- You need an Onbiom account to connect an assistant. There is a free plan. See the [plans page](https://onbiom.com/pricing) for limits.
 - Onbiom reads public pages. It never changes your website: suggested changes stay private drafts until you apply them.
 - [What the scanner reads](https://onbiom.com/crawler) · [Privacy](https://onbiom.com/privacy) · [Terms](https://onbiom.com/terms)
 - Questions: support@onbiom.com
