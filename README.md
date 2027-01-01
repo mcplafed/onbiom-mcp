@@ -1,5 +1,7 @@
 # Onbiom for AI assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mcplafed-onbiom-mcp-2e2956b4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mcplafed-onbiom-mcp-2e2956b4)
+
 Ask your AI assistant what to fix on your website. [Onbiom](https://onbiom.com) checks how well Google and AI assistants can read a site, looks at security basics, and watches MCP servers for failures and changed tools.
 
 This repository holds only the connection files. The server itself runs at `https://onbiom.com/mcp` (Streamable HTTP, OAuth sign-in).
